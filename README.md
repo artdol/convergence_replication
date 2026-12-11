@@ -1,4 +1,4 @@
-# Replication code: the Shapley–Shubik market (Section 5.4)
+# Replication code for "How to Clear a Market": the Shapley–Shubik 3x3 market (Section 5.4)
 
 This folder reproduces Tables 2 and 3 of Section 5.4 for the housing market of Shapley and Shubik (1971, Table 1). It requires Python 3 with `numpy`, `scipy` and `numba`. The following command, run in this folder, reproduces every number in Section 5.4.
 
